@@ -1,8 +1,10 @@
+
 .banner {
-    background-color: darkcyan;
+    background-color: darkgrey;
     text-align: center;
 }
 
-.banner img{
+.banner img {
     max-width: 100%;
 }
+
